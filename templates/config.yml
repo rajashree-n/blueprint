@@ -1,0 +1,92 @@
+project:
+  name: "My Project"
+  description: "Project description"
+  version: "1.0.0"
+  team_size: 3
+
+specification:
+  # Enforces these sections in every spec
+  required_sections:
+    - overview
+    - success_criteria
+    - user_stories
+    - data_model
+    - api_design
+    - error_handling
+    - edge_cases
+    - performance_targets
+    - security_considerations
+    - testing_strategy
+
+  # Template to use for new specs
+  template: "specification.md"
+
+  # Validation rules
+  validation:
+    min_acceptance_criteria: 3
+    max_scope_items: 5
+    require_decision_rationale: true
+
+planning:
+  required_sections:
+    - architecture_overview
+    - technology_choices
+    - data_flow
+    - component_design
+    - deployment_strategy
+
+  include_diagrams: true
+  decision_format: "ADR"  # Architecture Decision Records
+
+tasks:
+  # Estimation scale
+  estimation:
+    tiny: "< 1 hour"
+    small: "1-2 hours"
+    medium: "2-4 hours"
+    large: "4-8 hours"
+    xlarge: "> 8 hours (break down)"
+
+  # Every task must have these
+  required_fields:
+    - title
+    - description
+    - acceptance_criteria
+    - estimate
+    - dependencies
+    - test_cases
+
+  # Must be reviewable in one PR
+  max_task_size: "large"
+
+  # Parallel task limits
+  max_concurrent: 3
+
+ai:
+  # Which AI models to optimize for
+  preferred_models:
+    - "claude-opus-4-5"
+    - "gpt-4-turbo"
+
+  # Context to inject into ALL prompts
+  context_injection: true
+
+  # Temperature settings
+  generation_temperature: 0.7
+  planning_temperature: 0.5
+
+  # Token budgets
+  spec_budget: 8000
+  plan_budget: 12000
+  task_budget: 6000
+
+review:
+  auto_generate_summary: true
+  require_test_coverage: 80
+  lint_before_merge: true
+  run_tests_before_merge: true
+
+archiving:
+  auto_archive_after: 30  # days
+  backup_old_specs: true
+  version_control: true

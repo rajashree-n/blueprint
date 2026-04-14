@@ -1,0 +1,55 @@
+{
+  "name": "blueprint-framework",
+  "version": "1.0.0",
+  "description": "Spec-Driven Development framework for AI-assisted software development",
+  "main": "index.js",
+  "bin": {
+    "blueprint": "./bin/blueprint-cli.js",
+    "spec-driven-dev": "./bin/blueprint-cli.js"
+  },
+  "scripts": {
+    "test": "node bin/blueprint-cli.js help",
+    "build": "chmod +x bin/blueprint-cli.js",
+    "prepare": "chmod +x bin/blueprint-cli.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "blueprint",
+    "spec-driven-development",
+    "ai-assisted-development",
+    "software-development",
+    "framework",
+    "specifications",
+    "requirements",
+    "agile",
+    "tdd",
+    "bdd",
+    "documentation",
+    "templates"
+  ],
+  "author": "Sandesh Patnurkar",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rajashree-n/blueprint-framework.git"
+  },
+  "bugs": {
+    "url": "https://github.com/rajashree-n/blueprint-framework/issues"
+  },
+  "homepage": "https://github.com/rajashree-n/blueprint-framework#readme",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "files": [
+    "bin/",
+    "templates/",
+    "README.md",
+    "LICENSE"
+  ],
+  "preferGlobal": true,
+  "os": [
+    "darwin",
+    "linux",
+    "win32"
+  ]
+}

@@ -1,0 +1,19 @@
+# Files to exclude from npm package
+.myframework/
+specs/
+.memory/
+myframework.sh
+node_modules/
+.git/
+.github/
+*.log
+.DS_Store
+.vscode/
+.idea/
+
+# Keep only the distribution files
+!templates/
+!bin/
+!README.md
+!LICENSE
+!package.json
