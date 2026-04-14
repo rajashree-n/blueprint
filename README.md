@@ -403,7 +403,7 @@ All development must follow these immutable rules:
    ```json
    {
      "repository": {
-       "url": "https://github.com/yourusername/blueprint-framework.git"
+       "url": "https://github.com/yourusername/blueprint.git"
      },
      "author": "Your Name"
    }
@@ -453,10 +453,10 @@ MIT License - see [LICENSE](LICENSE) file for details.
 
 ## 🔗 Links
 
-- [GitHub Repository](https://github.com/rajashree-n/blueprint-framework)
+- [GitHub Repository](https://github.com/rajashree-n/blueprint)
 - [npm Package](https://www.npmjs.com/package/blueprint-framework)
-- [Documentation](https://github.com/rajashree-n/blueprint-framework/wiki)
-- [Issues](https://github.com/rajashree-n/blueprint-framework/issues)
+- [Documentation](https://github.com/rajashree-n/blueprint/wiki)
+- [Issues](https://github.com/rajashree-n/blueprint/issues)
 
 ---
 

@@ -31,12 +31,12 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/rajashree-n/blueprint-framework.git"
+    "url": "https://github.com/rajashree-n/blueprint.git"
   },
   "bugs": {
-    "url": "https://github.com/rajashree-n/blueprint-framework/issues"
+    "url": "https://github.com/rajashree-n/blueprint/issues"
   },
-  "homepage": "https://github.com/rajashree-n/blueprint-framework#readme",
+  "homepage": "https://github.com/rajashree-n/blueprint#readme",
   "engines": {
     "node": ">=14.0.0"
   },

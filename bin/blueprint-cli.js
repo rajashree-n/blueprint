@@ -148,7 +148,7 @@ Examples:
   blueprint tasks user-authentication
   blueprint status user-authentication
 
-For more information, visit: https://github.com/rajashree-n/blueprint-framework
+For more information, visit: https://github.com/rajashree-n/blueprint
 `);
 }
 
