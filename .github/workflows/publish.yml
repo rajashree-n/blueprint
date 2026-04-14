@@ -51,11 +51,11 @@ jobs:
 
           ## Installation
           ```bash
-          npm install -g blueprint
+          npm install -g dev-blueprint
           ```
 
           ## Usage
           ```bash
-          blueprint init
-          blueprint spec <feature-name>
+          dev-blueprint init
+          dev-blueprint spec <feature-name>
           ```

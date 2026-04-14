@@ -37,7 +37,7 @@ function copyTemplate(templateName, targetPath, featureName) {
 }
 
 function initFramework() {
-  console.log('🚀 Initializing Blueprint project');
+  console.log('🚀 Initializing Dev Blueprint project');
 
   const dirs = [
     '.myframework/templates',
@@ -75,7 +75,7 @@ function initFramework() {
     }
   });
 
-  console.log('✅ Blueprint framework initialized');
+  console.log('✅ Dev Blueprint framework initialized');
 }
 
 function createSpec(featureName) {
@@ -131,24 +131,24 @@ function showStatus(featureName) {
 
 function showHelp() {
   console.log(`
-Blueprint Framework v1.0.0
+Dev Blueprint Framework v1.0.0
 
 Usage:
-  blueprint init                      # Initialize Blueprint in current project
-  blueprint spec <feature-name>       # Create specification
-  blueprint plan <feature-name>       # Create technical plan
-  blueprint tasks <feature-name>      # Create task breakdown
-  blueprint status <feature-name>     # Show progress
-  blueprint help                      # Show this help
+  dev-blueprint init                      # Initialize Dev Blueprint in current project
+  dev-blueprint spec <feature-name>       # Create specification
+  dev-blueprint plan <feature-name>       # Create technical plan
+  dev-blueprint tasks <feature-name>      # Create task breakdown
+  dev-blueprint status <feature-name>     # Show progress
+  dev-blueprint help                      # Show this help
 
 Examples:
-  blueprint init
-  blueprint spec user-authentication
-  blueprint plan user-authentication
-  blueprint tasks user-authentication
-  blueprint status user-authentication
+  dev-blueprint init
+  dev-blueprint spec user-authentication
+  dev-blueprint plan user-authentication
+  dev-blueprint tasks user-authentication
+  dev-blueprint status user-authentication
 
-For more information, visit: https://github.com/rajashree-n/blueprint
+For more information, visit: https://github.com/rajashree-n/dev-blueprint
 `);
 }
 

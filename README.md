@@ -1,6 +1,6 @@
-# Blueprint Framework
+# Dev Blueprint Framework
 
-[![npm version](https://badge.fury.io/js/blueprint.svg)](https://badge.fury.io/js/blueprint)
+[![npm version](https://badge.fury.io/js/dev-blueprint.svg)](https://badge.fury.io/js/dev-blueprint)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 A framework for **Spec-Driven Development** that transforms how AI coding agents build software by establishing **specifications as the source of truth** instead of chat prompts.
@@ -10,27 +10,27 @@ A framework for **Spec-Driven Development** that transforms how AI coding agents
 ### Global Installation (Recommended)
 
 ```bash
-npm install -g blueprint
+npm install -g dev-blueprint
 ```
 
-This makes the `blueprint` command available globally on your system.
+This makes the `dev-blueprint` command available globally on your system.
 
 ### Local Installation
 
 ```bash
-npm install --save-dev blueprint
+npm install --save-dev dev-blueprint
 ```
 
-Then use `npx blueprint` or add scripts to your `package.json`:
+Then use `npx dev-blueprint` or add scripts to your `package.json`:
 
 ```json
 {
   "scripts": {
-    "blueprint:init": "blueprint init",
-    "blueprint:spec": "blueprint spec",
-    "blueprint:plan": "blueprint plan",
-    "blueprint:tasks": "blueprint tasks",
-    "blueprint:status": "blueprint status"
+    "dev-blueprint:init": "dev-blueprint init",
+    "dev-blueprint:spec": "dev-blueprint spec",
+    "dev-blueprint:plan": "dev-blueprint plan",
+    "dev-blueprint:tasks": "dev-blueprint tasks",
+    "dev-blueprint:status": "dev-blueprint status"
   }
 }
 ```
@@ -38,27 +38,27 @@ Then use `npx blueprint` or add scripts to your `package.json`:
 ## 📋 Quick Start
 
 ```bash
-# Initialize Blueprint in any project
-blueprint init
+# Initialize Dev Blueprint in any project
+dev-blueprint init
 
 # Create a specification for a new feature
-blueprint spec user-authentication
+dev-blueprint spec user-authentication
 
 # Edit specs/user-authentication/specification.md with your requirements
 
 # Create a technical plan
-blueprint plan user-authentication
+dev-blueprint plan user-authentication
 
 # Create implementation tasks
-blueprint tasks user-authentication
+dev-blueprint tasks user-authentication
 
 # Check progress
-blueprint status user-authentication
+dev-blueprint status user-authentication
 ```
 
 ## 🎯 What is Spec-Driven Development?
 
-Blueprint establishes **specifications as the source of truth** for software development:
+Dev Blueprint establishes **specifications as the source of truth** for software development:
 
 1. **Specifications First**: Write detailed requirements before any code
 2. **AI-Guided Development**: Use AI assistants with structured context
@@ -68,7 +68,7 @@ Blueprint establishes **specifications as the source of truth** for software dev
 
 ## 📁 Framework Structure
 
-After running `blueprint init`, your project gets this structure:
+After running `dev-blueprint init`, your project gets this structure:
 
 ```
 .myframework/                    # Framework configuration
@@ -96,18 +96,18 @@ specs/                           # Source of truth
 
 | Command | Description |
 |---------|-------------|
-| `blueprint init` | Initialize Blueprint framework in current project |
-| `blueprint spec <feature>` | Create specification template |
-| `blueprint plan <feature>` | Create technical plan template |
-| `blueprint tasks <feature>` | Create task breakdown template |
-| `blueprint status <feature>` | Show completion status |
-| `blueprint help` | Show help information |
+| `dev-blueprint init` | Initialize Dev Blueprint framework in current project |
+| `dev-blueprint spec <feature>` | Create specification template |
+| `dev-blueprint plan <feature>` | Create technical plan template |
+| `dev-blueprint tasks <feature>` | Create task breakdown template |
+| `dev-blueprint status <feature>` | Show completion status |
+| `dev-blueprint help` | Show this help information |
 
 ## 📝 Development Workflow
 
 ### Phase 1: Specification
 ```bash
-blueprint spec user-login
+dev-blueprint spec user-login
 # Edit specs/user-login/specification.md
 ```
 - Define business requirements
@@ -117,7 +117,7 @@ blueprint spec user-login
 
 ### Phase 2: Planning
 ```bash
-blueprint plan user-login
+dev-blueprint plan user-login
 # Edit specs/user-login/plan.md
 ```
 - Design technical architecture
@@ -127,7 +127,7 @@ blueprint plan user-login
 
 ### Phase 3: Tasks
 ```bash
-blueprint tasks user-login
+dev-blueprint tasks user-login
 # Edit specs/user-login/tasks.md
 ```
 - Break into 2-4 hour tasks
@@ -149,7 +149,7 @@ Implement task 1.1 according to:
 ```
 You: Create a specification for user authentication
 
-Blueprint Context:
+Dev Blueprint Context:
 - Use template: .myframework/templates/specification.md
 - Follow constitution: .myframework/constitution.md
 - Include 3+ success criteria
@@ -161,7 +161,7 @@ Blueprint Context:
 ```
 You: @copilot implement user auth API
 
-Blueprint Requirements:
+Dev Blueprint Requirements:
 - Specification: specs/user-auth/specification.md (API section)
 - Plan: specs/user-auth/plan.md (architecture)
 - Constitution: .myframework/constitution.md (code standards)
@@ -204,14 +204,14 @@ Modify templates in `.myframework/templates/` for your domain:
 ### Team Workflow
 ```bash
 # Team lead creates spec
-blueprint spec payment-processing
+dev-blueprint spec payment-processing
 
 # Team reviews and approves
 # Then creates plan
-blueprint plan payment-processing
+dev-blueprint plan payment-processing
 
 # Developer creates tasks
-blueprint tasks payment-processing
+dev-blueprint tasks payment-processing
 
 # AI implements following specs
 ```
@@ -239,25 +239,25 @@ Add to your CI pipeline:
 
 ### Web API Feature
 ```bash
-blueprint spec user-registration
-blueprint plan user-registration
-blueprint tasks user-registration
+dev-blueprint spec user-registration
+dev-blueprint plan user-registration
+dev-blueprint tasks user-registration
 # Implement with AI using spec context
 ```
 
 ### Mobile App Feature
 ```bash
-blueprint spec offline-sync
-blueprint plan offline-sync
-blueprint tasks offline-sync
+dev-blueprint spec offline-sync
+dev-blueprint plan offline-sync
+dev-blueprint tasks offline-sync
 # AI implements following mobile-specific requirements
 ```
 
 ### Data Pipeline Feature
 ```bash
-blueprint spec data-aggregation
-blueprint plan data-aggregation
-blueprint tasks data-aggregation
+dev-blueprint spec data-aggregation
+dev-blueprint plan data-aggregation
+dev-blueprint tasks data-aggregation
 # AI implements with data processing specs
 ```
 
@@ -403,7 +403,7 @@ All development must follow these immutable rules:
    ```json
    {
      "repository": {
-       "url": "https://github.com/yourusername/blueprint.git"
+       "url": "https://github.com/yourusername/dev-blueprint.git"
      },
      "author": "Your Name"
    }
@@ -412,7 +412,7 @@ All development must follow these immutable rules:
 2. **Test locally**:
    ```bash
    npm install -g .
-   blueprint help
+   dev-blueprint help
    ./test-installation.sh
    ```
 
@@ -431,10 +431,10 @@ After publishing, users can verify installation:
 
 ```bash
 # Install globally
-npm install -g blueprint
+npm install -g dev-blueprint
 
 # Run installation test
-curl -fsSL https://raw.githubusercontent.com/yourusername/blueprint/main/test-installation.sh | bash
+curl -fsSL https://raw.githubusercontent.com/yourusername/dev-blueprint/main/test-installation.sh | bash
 ```
 
 ## 🤝 Contributing
@@ -453,10 +453,10 @@ MIT License - see [LICENSE](LICENSE) file for details.
 
 ## 🔗 Links
 
-- [GitHub Repository](https://github.com/rajashree-n/blueprint)
-- [npm Package](https://www.npmjs.com/package/blueprint)
-- [Documentation](https://github.com/rajashree-n/blueprint/wiki)
-- [Issues](https://github.com/rajashree-n/blueprint/issues)
+- [GitHub Repository](https://github.com/rajashree-n/dev-blueprint)
+- [npm Package](https://www.npmjs.com/package/dev-blueprint)
+- [Documentation](https://github.com/rajashree-n/dev-blueprint/wiki)
+- [Issues](https://github.com/rajashree-n/dev-blueprint/issues)
 
 ---
 

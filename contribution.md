@@ -64,7 +64,7 @@ To report a bug or request a feature, provide:
 If you add or modify commands, please verify them by running:
 
 ```bash
-node bin/blueprint-cli.js help
+node bin/dev-blueprint-cli.js help
 ```
 
 If you modify package metadata or scripts, confirm by running:

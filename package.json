@@ -1,20 +1,20 @@
 {
-  "name": "blueprint",
+  "name": "dev-blueprint",
   "version": "1.0.0",
   "description": "Spec-Driven Development framework for AI-assisted software development",
   "main": "index.js",
   "bin": {
-    "blueprint": "./bin/blueprint-cli.js",
-    "spec-driven-dev": "./bin/blueprint-cli.js"
+    "dev-blueprint": "./bin/dev-blueprint-cli.js",
+    "spec-driven-dev": "./bin/dev-blueprint-cli.js"
   },
   "scripts": {
-    "test": "node bin/blueprint-cli.js help",
-    "build": "chmod +x bin/blueprint-cli.js",
-    "prepare": "chmod +x bin/blueprint-cli.js",
+    "test": "node bin/dev-blueprint-cli.js help",
+    "build": "chmod +x bin/dev-blueprint-cli.js",
+    "prepare": "chmod +x bin/dev-blueprint-cli.js",
     "prepublishOnly": "npm run build"
   },
   "keywords": [
-    "blueprint",
+    "dev-blueprint",
     "spec-driven-development",
     "ai-assisted-development",
     "software-development",
@@ -27,16 +27,16 @@
     "documentation",
     "templates"
   ],
-  "author": "Sandesh Patnurkar",
+  "author": "Rajashree Naik",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/rajashree-n/blueprint.git"
+    "url": "https://github.com/rajashree-n/dev-blueprint.git"
   },
   "bugs": {
-    "url": "https://github.com/rajashree-n/blueprint/issues"
+    "url": "https://github.com/rajashree-n/dev-blueprint/issues"
   },
-  "homepage": "https://github.com/rajashree-n/blueprint#readme",
+  "homepage": "https://github.com/rajashree-n/dev-blueprint#readme",
   "engines": {
     "node": ">=14.0.0"
   },
