@@ -1,5 +1,5 @@
 {
-  "name": "blueprint-framework",
+  "name": "blueprint",
   "version": "1.0.0",
   "description": "Spec-Driven Development framework for AI-assisted software development",
   "main": "index.js",

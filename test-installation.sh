@@ -11,7 +11,7 @@ if command -v blueprint &> /dev/null; then
     echo "✅ Blueprint command found in PATH"
 else
     echo "❌ Blueprint command not found in PATH"
-    echo "   Make sure you installed with: npm install -g blueprint-framework"
+    echo "   Make sure you installed with: npm install -g blueprint"
     exit 1
 fi
 

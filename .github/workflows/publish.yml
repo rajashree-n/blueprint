@@ -51,7 +51,7 @@ jobs:
 
           ## Installation
           ```bash
-          npm install -g blueprint-framework
+          npm install -g blueprint
           ```
 
           ## Usage

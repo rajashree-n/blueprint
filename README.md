@@ -1,6 +1,6 @@
 # Blueprint Framework
 
-[![npm version](https://badge.fury.io/js/blueprint-framework.svg)](https://badge.fury.io/js/blueprint-framework)
+[![npm version](https://badge.fury.io/js/blueprint.svg)](https://badge.fury.io/js/blueprint)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 A framework for **Spec-Driven Development** that transforms how AI coding agents build software by establishing **specifications as the source of truth** instead of chat prompts.
@@ -10,7 +10,7 @@ A framework for **Spec-Driven Development** that transforms how AI coding agents
 ### Global Installation (Recommended)
 
 ```bash
-npm install -g blueprint-framework
+npm install -g blueprint
 ```
 
 This makes the `blueprint` command available globally on your system.
@@ -18,7 +18,7 @@ This makes the `blueprint` command available globally on your system.
 ### Local Installation
 
 ```bash
-npm install --save-dev blueprint-framework
+npm install --save-dev blueprint
 ```
 
 Then use `npx blueprint` or add scripts to your `package.json`:
@@ -431,10 +431,10 @@ After publishing, users can verify installation:
 
 ```bash
 # Install globally
-npm install -g blueprint-framework
+npm install -g blueprint
 
 # Run installation test
-curl -fsSL https://raw.githubusercontent.com/yourusername/blueprint-framework/main/test-installation.sh | bash
+curl -fsSL https://raw.githubusercontent.com/yourusername/blueprint/main/test-installation.sh | bash
 ```
 
 ## 🤝 Contributing
@@ -454,7 +454,7 @@ MIT License - see [LICENSE](LICENSE) file for details.
 ## 🔗 Links
 
 - [GitHub Repository](https://github.com/rajashree-n/blueprint)
-- [npm Package](https://www.npmjs.com/package/blueprint-framework)
+- [npm Package](https://www.npmjs.com/package/blueprint)
 - [Documentation](https://github.com/rajashree-n/blueprint/wiki)
 - [Issues](https://github.com/rajashree-n/blueprint/issues)
 
